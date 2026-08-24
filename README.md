@@ -1,32 +1,29 @@
-# OdontoCompany Capão Redondo — OPLINK (Multi-Links Oficial)
+# OPLINK — OdontoCompany Capão Redondo
 
-Canal oficial de multi-links e apresentação digital da unidade **OdontoCompany Capão Redondo**.
+OPLINK oficial de alta performance da unidade **OdontoCompany Capão Redondo** (São Paulo - SP), desenvolvido e mantido pela **OP7 Franchising**.
 
-## 📋 Informações da Unidade
-* **Responsável Técnico:** Dra. Daiara Frank
-* **CRO:** CRO-SP 149068
-* **Telefone / WhatsApp:** (11) 5511-0462
-* **Endereço:** Rua Túlio Mugnaini, 63, Jardim Avenida / Capão Redondo, São Paulo/SP - CEP 05798-330
-* **Horários:** Segunda a Sexta: 09h às 19h | Sábado: 09h às 14h
+## 📌 Informações da Unidade
+- **Unidade:** OdontoCompany Capão Redondo
+- **Responsável Técnico:** Dra. Daiara Frank (CRO-SP 149068)
+- **Cidade / UF:** São Paulo - SP
+- **WhatsApp Oficial:** (11) 5511-0462
+- **Site Oficial / LP:** [https://odc-franquados-lp-capao.vercel.app](https://odc-franquados-lp-capao.vercel.app)
+- **Instagram:** [@odontocompany.capaoredondo](https://www.instagram.com/odontocompany.capaoredondo)
 
-## 🚀 Tecnologias
-* HTML5 Semântico & Moderno
-* CSS3 Puro (Custom Properties, Double-Bezel, Glassmorphism, Responsive Mobile-First)
-* JavaScript Vanilla (Carrossel Touch-Swipe, Live Status de Horários, Modais Acessíveis)
-* Zero Build Step (Compatível 100% com Vercel "Other" / Static Deploy)
+## ⚡ Stack Tecnológica & Performance
+- **Arquitetura:** Jamstack / Mobile-First Bio-Link 100% Estático (Zero JavaScript Framework Overhead)
+- **Engine:** HTML5 Semântico + CSS3 Moderno (Custom Properties, Backdrop Blur) + Vanilla JavaScript
+- **Ícones & Imagens:** Vetores SVG Matemáticos + WebP de Alta Compressão
+- **Acessibilidade & SEO:** OpenGraph, Twitter Cards, Schema.org JSON-LD (Dentist Specification)
+- **Hospedagem / Deploy:** Vercel (Preset: *Other*)
 
-## 📦 Como Rodar Localmente
-Basta abrir o arquivo `index.html` em qualquer navegador ou rodar um servidor web estático:
-
+## 🚀 Como Executar Localmente
 ```bash
-# Com Python
-python -m http.server 3000
-
-# Com Node / npx
+# Servir com qualquer servidor estático HTTP
 npx serve .
+# ou com Python
+python -m http.server 8080
 ```
 
-## 🌐 Deploy na Vercel
-1. Criar novo projeto na Vercel importando este repositório.
-2. Selecionar o Framework Preset: **Other**.
-3. Clicar em **Deploy**. O site estará no ar em segundos!
+---
+*© ODONTOCOMPANY CAPÃO REDONDO. Desenvolvido por OP7 Franchising.*
