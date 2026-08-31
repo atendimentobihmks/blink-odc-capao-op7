@@ -1,7 +1,7 @@
 # Segurança, Privacidade e Conformidade LGPD
 
 ## Unidade: OdontoCompany Capão Redondo
-* **Responsável Técnico:** Dra. Daiara Frank (CRO-SP 149068)
+* **Responsável Técnico:** Dra. Thaisa S. Magalhães (CRO/SP 118582)
 * **Endereço:** Rua Túlio Mugnaini, 63, Jardim Avenida / Capão Redondo, São Paulo/SP - CEP 05798-330
 * **Data de Implementação:** Agosto de 2026
 

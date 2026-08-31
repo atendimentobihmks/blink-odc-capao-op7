@@ -4,7 +4,7 @@ OPLINK oficial de alta performance da unidade **OdontoCompany Capão Redondo** (
 
 ## 📌 Informações da Unidade
 - **Unidade:** OdontoCompany Capão Redondo
-- **Responsável Técnico:** Dra. Daiara Frank (CRO-SP 149068)
+- **Responsável Técnico:** Dra. Thaisa S. Magalhães (CRO/SP 118582)
 - **Cidade / UF:** São Paulo - SP
 - **WhatsApp Oficial:** (11) 5511-0462
 - **Site Oficial / LP:** [https://odc-franquados-lp-capao.vercel.app](https://odc-franquados-lp-capao.vercel.app)
